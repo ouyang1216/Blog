@@ -1,0 +1,400 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - navigation [ref=e4]:
+      - generic [ref=e5]:
+        - link "Tech Blog" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e7]: Tech
+          - text: Blog
+        - list [ref=e8]:
+          - listitem [ref=e9]:
+            - link "首页" [ref=e10] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e11]:
+            - link "分类" [ref=e12] [cursor=pointer]:
+              - /url: /category
+          - listitem [ref=e13]:
+            - link "搜索" [ref=e14] [cursor=pointer]:
+              - /url: /search
+          - listitem [ref=e15]:
+            - link "我的" [ref=e100] [cursor=pointer]:
+              - /url: /profile
+          - listitem [ref=e17]:
+            - link "管理" [ref=e101] [cursor=pointer]:
+              - /url: /admin
+          - listitem [ref=e102]:
+            - button "退出" [ref=e103]
+    - main [ref=e19]:
+      - generic [ref=e104]:
+        - navigation [ref=e105]:
+          - generic [ref=e106]:
+            - link "Tech Blog" [ref=e107] [cursor=pointer]:
+              - /url: /
+              - generic [ref=e108]: Tech
+              - text: Blog
+            - list [ref=e109]:
+              - listitem [ref=e110]:
+                - link "首页" [ref=e111] [cursor=pointer]:
+                  - /url: /
+              - listitem [ref=e112]:
+                - link "分类" [ref=e113] [cursor=pointer]:
+                  - /url: /category
+              - listitem [ref=e114]:
+                - link "搜索" [ref=e115] [cursor=pointer]:
+                  - /url: /search
+              - listitem [ref=e116]:
+                - link "我的" [ref=e117] [cursor=pointer]:
+                  - /url: /profile
+              - listitem [ref=e118]:
+                - link "管理" [ref=e119] [cursor=pointer]:
+                  - /url: /admin
+              - listitem [ref=e120]:
+                - button "退出" [ref=e121]
+        - main [ref=e122]:
+          - generic [ref=e124]:
+            - generic [ref=e125]:
+              - heading "Welcome to TechBlog" [level=1] [ref=e126]
+              - paragraph [ref=e127]: 探索科技前沿，分享技术见解，记录生活感悟
+            - generic [ref=e129]:
+              - textbox "搜索文章..." [ref=e130]
+              - button "搜索" [ref=e131] [cursor=pointer]
+            - heading "最新文章" [level=2] [ref=e132]
+            - generic [ref=e133]:
+              - generic [ref=e134]:
+                - generic [ref=e135]:
+                  - generic [ref=e136]: 2026年3月20日
+                  - generic [ref=e137]: •
+                  - link "教育" [ref=e138] [cursor=pointer]:
+                    - /url: /category/education
+                  - generic [ref=e139]: •
+                  - generic [ref=e140]: 5 阅读
+                - link "养猪生产中的“高危致死陷阱”" [ref=e141] [cursor=pointer]:
+                  - /url: /article/18
+                - paragraph [ref=e142]: 如果您想避免猪只死亡，请务必避开以下这些极端错误的操作。这些是导致猪场“快速死猪”的最常见原因： 1. 饲料与饮水的“致命错误” 突然更换饲料：没有经过3-5天的过渡期，直接从一种料换到另一种料（尤其是从妊娠料突然换成哺乳料），会导致肠道菌群紊乱，引发急性肠胃胀气或顽固性便秘，严重时可导致肠...
+                - generic [ref=e143]:
+                  - generic [ref=e144]: 作者：胡建宾
+                  - generic [ref=e145]:
+                    - generic [ref=e146]: ❤️ 0
+                    - generic [ref=e147]: 💬 0
+              - generic [ref=e148]:
+                - generic [ref=e149]:
+                  - generic [ref=e150]: 2026年3月20日
+                  - generic [ref=e151]: •
+                  - link "教育" [ref=e152] [cursor=pointer]:
+                    - /url: /category/education
+                  - generic [ref=e153]: •
+                  - generic [ref=e154]: 17 阅读
+                - link "母猪精细化饲养管理指南：从后备到哺乳的科学喂养" [ref=e155] [cursor=pointer]:
+                  - /url: /article/17
+                - paragraph [ref=e156]: 在生猪养殖中，母猪是生产的核心引擎。母猪的饲养管理水平，直接决定了猪场的繁殖效率、仔猪的健康状况以及整体的经济效益。俗话说“母壮儿肥”，科学的喂养不仅要满足母猪自身的营养需求，更要兼顾其繁殖性能、泌乳能力以及长期的使用年限。 以下将从后备母猪、妊娠母猪、围产期母猪、哺乳母猪四个关键阶段，详细阐...
+                - generic [ref=e157]:
+                  - generic [ref=e158]: 作者：胡建宾
+                  - generic [ref=e159]:
+                    - generic [ref=e160]: ❤️ 3
+                    - generic [ref=e161]: 💬 0
+              - generic [ref=e162]:
+                - generic [ref=e163]:
+                  - generic [ref=e164]: 2026年3月20日
+                  - generic [ref=e165]: •
+                  - link "教育" [ref=e166] [cursor=pointer]:
+                    - /url: /category/education
+                  - generic [ref=e167]: •
+                  - generic [ref=e168]: 4 阅读
+                - link "母猪的产后护理" [ref=e169] [cursor=pointer]:
+                  - /url: /article/16
+                - paragraph [ref=e170]: 母猪的产后护理...
+                - generic [ref=e171]:
+                  - generic [ref=e172]: 作者：ct1
+                  - generic [ref=e173]:
+                    - generic [ref=e174]: ❤️ 1
+                    - generic [ref=e175]: 💬 0
+              - generic [ref=e176]:
+                - generic [ref=e177]:
+                  - generic [ref=e178]: 2026年3月19日
+                  - generic [ref=e179]: •
+                  - link "教育" [ref=e180] [cursor=pointer]:
+                    - /url: /category/education
+                  - generic [ref=e181]: •
+                  - generic [ref=e182]: 826 阅读
+                - link "在线教育的未来发展" [ref=e183] [cursor=pointer]:
+                  - /url: /article/15
+                - paragraph [ref=e184]: <p>在线教育已经成为教育领域的重要组成部分，特别是在疫情期间得到了快速发展。</p><p>本文分析了在线教育的优势和挑战，以及未来的发展趋势。</p><p>探讨了如何利用在线教育平台获得更好的学习体验。</p>...
+                - generic [ref=e185]:
+                  - link "区块链" [ref=e186] [cursor=pointer]:
+                    - /url: /tag/-24
+                  - link "机器学习" [ref=e187] [cursor=pointer]:
+                    - /url: /tag/-23
+                  - link "人工智能" [ref=e188] [cursor=pointer]:
+                    - /url: /tag/-22
+                - generic [ref=e189]:
+                  - generic [ref=e190]: 作者：admin
+                  - generic [ref=e191]:
+                    - generic [ref=e192]: ❤️ 85
+                    - generic [ref=e193]: 💬 0
+              - generic [ref=e194]:
+                - generic [ref=e195]:
+                  - generic [ref=e196]: 2026年3月19日
+                  - generic [ref=e197]: •
+                  - link "教育" [ref=e198] [cursor=pointer]:
+                    - /url: /category/education
+                  - generic [ref=e199]: •
+                  - generic [ref=e200]: 762 阅读
+                - link "如何提高学习效率" [ref=e201] [cursor=pointer]:
+                  - /url: /article/14
+                - paragraph [ref=e202]: <p>在信息爆炸的时代，提高学习效率变得越来越重要。</p><p>本文分享了一些科学的学习方法和技巧，包括间隔重复、主动回忆和费曼学习法等。</p><p>通过这些方法，你可以更有效地吸收和记忆知识，提高学习效果。</p>...
+                - generic [ref=e203]:
+                  - link "设计" [ref=e204] [cursor=pointer]:
+                    - /url: /tag/-21
+                  - link "编程" [ref=e205] [cursor=pointer]:
+                    - /url: /tag/-20
+                - generic [ref=e206]:
+                  - generic [ref=e207]: 作者：admin
+                  - generic [ref=e208]:
+                    - generic [ref=e209]: ❤️ 78
+                    - generic [ref=e210]: 💬 0
+              - generic [ref=e211]:
+                - generic [ref=e212]:
+                  - generic [ref=e213]: 2026年3月19日
+                  - generic [ref=e214]: •
+                  - link "健康" [ref=e215] [cursor=pointer]:
+                    - /url: /category/health
+                  - generic [ref=e216]: •
+                  - generic [ref=e217]: 700 阅读
+                - link "日常运动的重要性" [ref=e218] [cursor=pointer]:
+                  - /url: /article/13
+                - paragraph [ref=e219]: <p>定期运动对身体健康有很多好处，包括增强心肺功能、提高免疫力和改善心情。</p><p>本文介绍了适合不同人群的运动方式和运动强度。</p><p>分享了如何制定适合自己的运动计划，让运动成为日常生活的一部分。</p>...
+                - generic [ref=e220]:
+                  - link "睡眠" [ref=e221] [cursor=pointer]:
+                    - /url: /tag/-18
+                  - link "运动" [ref=e222] [cursor=pointer]:
+                    - /url: /tag/-17
+                - generic [ref=e223]:
+                  - generic [ref=e224]: 作者：admin
+                  - generic [ref=e225]:
+                    - generic [ref=e226]: ❤️ 70
+                    - generic [ref=e227]: 💬 0
+              - generic [ref=e228]:
+                - generic [ref=e229]:
+                  - generic [ref=e230]: 2026年3月19日
+                  - generic [ref=e231]: •
+                  - link "健康" [ref=e232] [cursor=pointer]:
+                    - /url: /category/health
+                  - generic [ref=e233]: •
+                  - generic [ref=e234]: 652 阅读
+                - link "如何改善睡眠质量" [ref=e235] [cursor=pointer]:
+                  - /url: /article/12
+                - paragraph [ref=e236]: <p>良好的睡眠对身体健康和心理健康都至关重要。</p><p>本文分析了影响睡眠质量的因素，包括环境、生活习惯和心理状态等。</p><p>分享了一些实用的方法，帮助你改善睡眠质量，获得更好的休息。</p>...
+                - generic [ref=e237]:
+                  - link "冥想" [ref=e238] [cursor=pointer]:
+                    - /url: /tag/-19
+                  - link "睡眠" [ref=e239] [cursor=pointer]:
+                    - /url: /tag/-18
+                - generic [ref=e240]:
+                  - generic [ref=e241]: 作者：admin
+                  - generic [ref=e242]:
+                    - generic [ref=e243]: ❤️ 65
+                    - generic [ref=e244]: 💬 0
+              - generic [ref=e245]:
+                - generic [ref=e246]:
+                  - generic [ref=e247]: 2026年3月19日
+                  - generic [ref=e248]: •
+                  - link "生活方式" [ref=e249] [cursor=pointer]:
+                    - /url: /category/lifestyle
+                  - generic [ref=e250]: •
+                  - generic [ref=e251]: 600 阅读
+                - link "如何建立良好的阅读习惯" [ref=e252] [cursor=pointer]:
+                  - /url: /article/11
+                - paragraph [ref=e253]: <p>阅读是一种丰富知识、拓展视野的重要方式。</p><p>本文分享了如何建立和保持良好的阅读习惯，包括选择适合自己的书籍、设定阅读目标和创造阅读环境等。</p><p>通过培养阅读习惯，你可以不断提升自己的知识水平和思维能力。</p>...
+                - generic [ref=e254]:
+                  - link "电影" [ref=e255] [cursor=pointer]:
+                    - /url: /tag/-14
+                  - link "阅读" [ref=e256] [cursor=pointer]:
+                    - /url: /tag/-13
+                - generic [ref=e257]:
+                  - generic [ref=e258]: 作者：admin
+                  - generic [ref=e259]:
+                    - generic [ref=e260]: ❤️ 60
+                    - generic [ref=e261]: 💬 0
+              - generic [ref=e262]:
+                - generic [ref=e263]:
+                  - generic [ref=e264]: 2026年3月19日
+                  - generic [ref=e265]: •
+                  - link "生活方式" [ref=e266] [cursor=pointer]:
+                    - /url: /category/lifestyle
+                  - generic [ref=e267]: •
+                  - generic [ref=e268]: 551 阅读
+                - link "旅行中的健康饮食指南" [ref=e269] [cursor=pointer]:
+                  - /url: /article/10
+                - paragraph [ref=e270]: <p>旅行是一种放松和探索的方式，但也可能对健康饮食造成挑战。</p><p>本文提供了旅行中保持健康饮食的实用建议，包括如何选择健康的食物、控制食量和保持水分摄入。</p><p>通过合理的饮食规划，让你的旅行更加健康和愉快。</p>...
+                - generic [ref=e271]:
+                  - link "美食" [ref=e272] [cursor=pointer]:
+                    - /url: /tag/-11
+                  - link "旅行" [ref=e273] [cursor=pointer]:
+                    - /url: /tag/-10
+                - generic [ref=e274]:
+                  - generic [ref=e275]: 作者：admin
+                  - generic [ref=e276]:
+                    - generic [ref=e277]: ❤️ 55
+                    - generic [ref=e278]: 💬 0
+              - generic [ref=e279]:
+                - generic [ref=e280]:
+                  - generic [ref=e281]: 2026年3月19日
+                  - generic [ref=e282]: •
+                  - link "商业" [ref=e283] [cursor=pointer]:
+                    - /url: /category/business
+                  - generic [ref=e284]: •
+                  - generic [ref=e285]: 500 阅读
+                - link "数字营销的未来趋势" [ref=e286] [cursor=pointer]:
+                  - /url: /article/9
+                - paragraph [ref=e287]: <p>数字营销领域正在快速发展，新的技术和平台不断涌现。</p><p>本文探讨了数字营销的最新趋势，包括内容营销、社交媒体营销、AI驱动的营销和影响者营销等。</p><p>分享如何制定有效的数字营销策略，提高品牌知名度和转化率。</p>...
+                - generic [ref=e288]:
+                  - link "市场营销" [ref=e289] [cursor=pointer]:
+                    - /url: /tag/-6
+                  - link "商业策略" [ref=e290] [cursor=pointer]:
+                    - /url: /tag
+                - generic [ref=e291]:
+                  - generic [ref=e292]: 作者：admin
+                  - generic [ref=e293]:
+                    - generic [ref=e294]: ❤️ 50
+                    - generic [ref=e295]: 💬 0
+            - heading "热门文章" [level=2] [ref=e296]
+            - generic [ref=e297]:
+              - generic [ref=e298]:
+                - generic [ref=e299]:
+                  - generic [ref=e300]: 2026年3月19日
+                  - generic [ref=e301]: •
+                  - link "教育" [ref=e302] [cursor=pointer]:
+                    - /url: /category/education
+                  - generic [ref=e303]: •
+                  - generic [ref=e304]: 826 阅读
+                - link "在线教育的未来发展" [ref=e305] [cursor=pointer]:
+                  - /url: /article/15
+                - paragraph [ref=e306]: <p>在线教育已经成为教育领域的重要组成部分，特别是在疫情期间得到了快速发展。</p><p>本文分析了在线教育的优势和挑战，以及未来的发展趋势。</p><p>探讨了如何利用在线教育平台获得更好的学习体验。</p>...
+                - generic [ref=e307]:
+                  - link "区块链" [ref=e308] [cursor=pointer]:
+                    - /url: /tag/-24
+                  - link "机器学习" [ref=e309] [cursor=pointer]:
+                    - /url: /tag/-23
+                  - link "人工智能" [ref=e310] [cursor=pointer]:
+                    - /url: /tag/-22
+                - generic [ref=e311]:
+                  - generic [ref=e312]: 作者：admin
+                  - generic [ref=e313]:
+                    - generic [ref=e314]: ❤️ 85
+                    - generic [ref=e315]: 💬 0
+              - generic [ref=e316]:
+                - generic [ref=e317]:
+                  - generic [ref=e318]: 2026年3月19日
+                  - generic [ref=e319]: •
+                  - link "教育" [ref=e320] [cursor=pointer]:
+                    - /url: /category/education
+                  - generic [ref=e321]: •
+                  - generic [ref=e322]: 762 阅读
+                - link "如何提高学习效率" [ref=e323] [cursor=pointer]:
+                  - /url: /article/14
+                - paragraph [ref=e324]: <p>在信息爆炸的时代，提高学习效率变得越来越重要。</p><p>本文分享了一些科学的学习方法和技巧，包括间隔重复、主动回忆和费曼学习法等。</p><p>通过这些方法，你可以更有效地吸收和记忆知识，提高学习效果。</p>...
+                - generic [ref=e325]:
+                  - link "设计" [ref=e326] [cursor=pointer]:
+                    - /url: /tag/-21
+                  - link "编程" [ref=e327] [cursor=pointer]:
+                    - /url: /tag/-20
+                - generic [ref=e328]:
+                  - generic [ref=e329]: 作者：admin
+                  - generic [ref=e330]:
+                    - generic [ref=e331]: ❤️ 78
+                    - generic [ref=e332]: 💬 0
+              - generic [ref=e333]:
+                - generic [ref=e334]:
+                  - generic [ref=e335]: 2026年3月19日
+                  - generic [ref=e336]: •
+                  - link "健康" [ref=e337] [cursor=pointer]:
+                    - /url: /category/health
+                  - generic [ref=e338]: •
+                  - generic [ref=e339]: 700 阅读
+                - link "日常运动的重要性" [ref=e340] [cursor=pointer]:
+                  - /url: /article/13
+                - paragraph [ref=e341]: <p>定期运动对身体健康有很多好处，包括增强心肺功能、提高免疫力和改善心情。</p><p>本文介绍了适合不同人群的运动方式和运动强度。</p><p>分享了如何制定适合自己的运动计划，让运动成为日常生活的一部分。</p>...
+                - generic [ref=e342]:
+                  - link "睡眠" [ref=e343] [cursor=pointer]:
+                    - /url: /tag/-18
+                  - link "运动" [ref=e344] [cursor=pointer]:
+                    - /url: /tag/-17
+                - generic [ref=e345]:
+                  - generic [ref=e346]: 作者：admin
+                  - generic [ref=e347]:
+                    - generic [ref=e348]: ❤️ 70
+                    - generic [ref=e349]: 💬 0
+              - generic [ref=e350]:
+                - generic [ref=e351]:
+                  - generic [ref=e352]: 2026年3月19日
+                  - generic [ref=e353]: •
+                  - link "健康" [ref=e354] [cursor=pointer]:
+                    - /url: /category/health
+                  - generic [ref=e355]: •
+                  - generic [ref=e356]: 652 阅读
+                - link "如何改善睡眠质量" [ref=e357] [cursor=pointer]:
+                  - /url: /article/12
+                - paragraph [ref=e358]: <p>良好的睡眠对身体健康和心理健康都至关重要。</p><p>本文分析了影响睡眠质量的因素，包括环境、生活习惯和心理状态等。</p><p>分享了一些实用的方法，帮助你改善睡眠质量，获得更好的休息。</p>...
+                - generic [ref=e359]:
+                  - link "冥想" [ref=e360] [cursor=pointer]:
+                    - /url: /tag/-19
+                  - link "睡眠" [ref=e361] [cursor=pointer]:
+                    - /url: /tag/-18
+                - generic [ref=e362]:
+                  - generic [ref=e363]: 作者：admin
+                  - generic [ref=e364]:
+                    - generic [ref=e365]: ❤️ 65
+                    - generic [ref=e366]: 💬 0
+        - generic [ref=e367]:
+          - generic [ref=e368]:
+            - generic [ref=e369]:
+              - heading "TechBlog" [level=3] [ref=e370]
+              - paragraph [ref=e371]: 一个充满科技感的个人博客平台，分享技术见解和生活感悟。
+            - generic [ref=e372]:
+              - heading "快速链接" [level=3] [ref=e373]
+              - list [ref=e374]:
+                - listitem [ref=e375]:
+                  - link "首页" [ref=e376] [cursor=pointer]:
+                    - /url: /
+                - listitem [ref=e377]:
+                  - link "分类" [ref=e378] [cursor=pointer]:
+                    - /url: /category
+                - listitem [ref=e379]:
+                  - link "搜索" [ref=e380] [cursor=pointer]:
+                    - /url: /search
+                - listitem [ref=e381]:
+                  - link "管理" [ref=e382] [cursor=pointer]:
+                    - /url: /admin
+            - generic [ref=e383]:
+              - heading "联系我" [level=3] [ref=e384]
+              - paragraph [ref=e385]: 邮箱：contact@techblog.com
+              - paragraph [ref=e386]: GitHub：github.com/techblog
+              - paragraph [ref=e387]: Twitter：@techblog
+          - paragraph [ref=e389]: © 2026 TechBlog. All rights reserved.
+    - contentinfo [ref=e76]:
+      - generic [ref=e77]:
+        - generic [ref=e78]:
+          - heading "TechBlog" [level=3] [ref=e79]
+          - paragraph [ref=e80]: 一个充满科技感的个人博客平台，分享技术见解和生活感悟。
+        - generic [ref=e81]:
+          - heading "快速链接" [level=3] [ref=e82]
+          - list [ref=e83]:
+            - listitem [ref=e84]:
+              - link "首页" [ref=e85] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e86]:
+              - link "分类" [ref=e87] [cursor=pointer]:
+                - /url: /category
+            - listitem [ref=e88]:
+              - link "搜索" [ref=e89] [cursor=pointer]:
+                - /url: /search
+            - listitem [ref=e90]:
+              - link "管理" [ref=e91] [cursor=pointer]:
+                - /url: /admin
+        - generic [ref=e92]:
+          - heading "联系我" [level=3] [ref=e93]
+          - paragraph [ref=e94]: 邮箱：contact@techblog.com
+          - paragraph [ref=e95]: GitHub：github.com/techblog
+          - paragraph [ref=e96]: Twitter：@techblog
+      - paragraph [ref=e98]: © 2026 TechBlog. All rights reserved.
+  - alert [ref=e99]: /

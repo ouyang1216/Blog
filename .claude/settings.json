@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node /tmp/p1.js)"
+    ]
+  }
+}

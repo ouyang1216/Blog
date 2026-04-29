@@ -1,0 +1,106 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - navigation [ref=e4]:
+      - generic [ref=e5]:
+        - link "Tech Blog" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e7]: Tech
+          - text: Blog
+        - list [ref=e8]:
+          - listitem [ref=e9]:
+            - link "首页" [ref=e10] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e11]:
+            - link "分类" [ref=e12] [cursor=pointer]:
+              - /url: /category
+          - listitem [ref=e13]:
+            - link "搜索" [ref=e14] [cursor=pointer]:
+              - /url: /search
+          - listitem [ref=e15]:
+            - link "我的" [ref=e16] [cursor=pointer]:
+              - /url: /profile
+          - listitem [ref=e17]:
+            - link "管理" [ref=e18] [cursor=pointer]:
+              - /url: /admin
+          - listitem [ref=e19]:
+            - button "退出" [ref=e20]
+    - main [ref=e21]:
+      - generic [ref=e23]:
+        - navigation [ref=e24]:
+          - generic [ref=e25]:
+            - link "Tech Blog" [ref=e26] [cursor=pointer]:
+              - /url: /
+              - generic [ref=e27]: Tech
+              - text: Blog
+            - list [ref=e28]:
+              - listitem [ref=e29]:
+                - link "首页" [ref=e30] [cursor=pointer]:
+                  - /url: /
+              - listitem [ref=e31]:
+                - link "分类" [ref=e32] [cursor=pointer]:
+                  - /url: /category
+              - listitem [ref=e33]:
+                - link "搜索" [ref=e34] [cursor=pointer]:
+                  - /url: /search
+              - listitem [ref=e35]:
+                - link "我的" [ref=e36] [cursor=pointer]:
+                  - /url: /profile
+              - listitem [ref=e37]:
+                - link "管理" [ref=e38] [cursor=pointer]:
+                  - /url: /admin
+              - listitem [ref=e39]:
+                - button "退出" [ref=e40]
+        - main [ref=e41]
+        - generic [ref=e45]:
+          - generic [ref=e46]:
+            - generic [ref=e47]:
+              - heading "TechBlog" [level=3] [ref=e48]
+              - paragraph [ref=e49]: 一个充满科技感的个人博客平台，分享技术见解和生活感悟。
+            - generic [ref=e50]:
+              - heading "快速链接" [level=3] [ref=e51]
+              - list [ref=e52]:
+                - listitem [ref=e53]:
+                  - link "首页" [ref=e54] [cursor=pointer]:
+                    - /url: /
+                - listitem [ref=e55]:
+                  - link "分类" [ref=e56] [cursor=pointer]:
+                    - /url: /category
+                - listitem [ref=e57]:
+                  - link "搜索" [ref=e58] [cursor=pointer]:
+                    - /url: /search
+                - listitem [ref=e59]:
+                  - link "管理" [ref=e60] [cursor=pointer]:
+                    - /url: /admin
+            - generic [ref=e61]:
+              - heading "联系我" [level=3] [ref=e62]
+              - paragraph [ref=e63]: 邮箱：contact@techblog.com
+              - paragraph [ref=e64]: GitHub：github.com/techblog
+              - paragraph [ref=e65]: Twitter：@techblog
+          - paragraph [ref=e67]: © 2026 TechBlog. All rights reserved.
+    - contentinfo [ref=e68]:
+      - generic [ref=e69]:
+        - generic [ref=e70]:
+          - heading "TechBlog" [level=3] [ref=e71]
+          - paragraph [ref=e72]: 一个充满科技感的个人博客平台，分享技术见解和生活感悟。
+        - generic [ref=e73]:
+          - heading "快速链接" [level=3] [ref=e74]
+          - list [ref=e75]:
+            - listitem [ref=e76]:
+              - link "首页" [ref=e77] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e78]:
+              - link "分类" [ref=e79] [cursor=pointer]:
+                - /url: /category
+            - listitem [ref=e80]:
+              - link "搜索" [ref=e81] [cursor=pointer]:
+                - /url: /search
+            - listitem [ref=e82]:
+              - link "管理" [ref=e83] [cursor=pointer]:
+                - /url: /admin
+        - generic [ref=e84]:
+          - heading "联系我" [level=3] [ref=e85]
+          - paragraph [ref=e86]: 邮箱：contact@techblog.com
+          - paragraph [ref=e87]: GitHub：github.com/techblog
+          - paragraph [ref=e88]: Twitter：@techblog
+      - paragraph [ref=e90]: © 2026 TechBlog. All rights reserved.
+  - alert [ref=e91]

@@ -1,0 +1,319 @@
+- generic [ref=e1]:
+  - generic [ref=e3]:
+    - navigation [ref=e4]:
+      - generic [ref=e5]:
+        - link "Tech Blog" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e7]: Tech
+          - text: Blog
+        - list [ref=e8]:
+          - listitem [ref=e9]:
+            - link "首页" [ref=e10] [cursor=pointer]:
+              - /url: /
+          - listitem [ref=e11]:
+            - link "分类" [ref=e12] [cursor=pointer]:
+              - /url: /category
+          - listitem [ref=e13]:
+            - link "搜索" [ref=e14] [cursor=pointer]:
+              - /url: /search
+          - listitem [ref=e15]:
+            - link "我的" [ref=e16] [cursor=pointer]:
+              - /url: /profile
+          - listitem [ref=e17]:
+            - link "管理" [ref=e18] [cursor=pointer]:
+              - /url: /admin
+          - listitem [ref=e19]:
+            - button "退出" [ref=e20]
+    - main [ref=e21]:
+      - generic [ref=e23]:
+        - navigation [ref=e24]:
+          - generic [ref=e25]:
+            - link "Tech Blog" [ref=e26] [cursor=pointer]:
+              - /url: /
+              - generic [ref=e27]: Tech
+              - text: Blog
+            - list [ref=e28]:
+              - listitem [ref=e29]:
+                - link "首页" [ref=e30] [cursor=pointer]:
+                  - /url: /
+              - listitem [ref=e31]:
+                - link "分类" [ref=e32] [cursor=pointer]:
+                  - /url: /category
+              - listitem [ref=e33]:
+                - link "搜索" [ref=e34] [cursor=pointer]:
+                  - /url: /search
+              - listitem [ref=e35]:
+                - link "我的" [ref=e36] [cursor=pointer]:
+                  - /url: /profile
+              - listitem [ref=e37]:
+                - link "管理" [ref=e38] [cursor=pointer]:
+                  - /url: /admin
+              - listitem [ref=e39]:
+                - button "退出" [ref=e40]
+        - main [ref=e41]:
+          - generic [ref=e43]:
+            - button "← 返回" [ref=e92] [cursor=pointer]
+            - generic [ref=e93]:
+              - generic [ref=e94]:
+                - generic [ref=e95]:
+                  - heading "Web开发的未来趋势" [level=1] [ref=e96]
+                  - generic [ref=e97]:
+                    - generic [ref=e98]:
+                      - generic [ref=e99]: 作者：
+                      - link "admin" [ref=e100] [cursor=pointer]:
+                        - /url: /profile/1
+                    - generic [ref=e101]:
+                      - generic [ref=e102]: 发布时间：
+                      - text: 2026年3月19日 14:06
+                    - generic [ref=e103]:
+                      - generic [ref=e104]: 阅读：
+                      - text: "100"
+                    - generic [ref=e105]:
+                      - generic [ref=e106]: 点赞：
+                      - text: "11"
+                    - generic [ref=e107]:
+                      - generic [ref=e108]: 评论：
+                      - text: "0"
+                  - generic [ref=e109]:
+                    - link "技术" [ref=e110] [cursor=pointer]:
+                      - /url: /category/technology
+                    - link "Vue" [ref=e111] [cursor=pointer]:
+                      - /url: /tag/vue
+                    - link "React" [ref=e112] [cursor=pointer]:
+                      - /url: /tag/react
+                    - link "JavaScript" [ref=e113] [cursor=pointer]:
+                      - /url: /tag/javascript
+                    - link "Django" [ref=e114] [cursor=pointer]:
+                      - /url: /tag/django
+                    - link "Python" [ref=e115] [cursor=pointer]:
+                      - /url: /tag/python
+                  - generic [ref=e117]:
+                    - paragraph [ref=e118]: Web开发领域正在经历快速变化，从前端框架到后端架构，都在不断演进。
+                    - paragraph [ref=e119]: React、Vue和Angular等前端框架继续主导市场，而Serverless架构和微服务也越来越受欢迎。
+                    - paragraph [ref=e120]: 未来，Web开发将更加注重用户体验、性能优化和安全性。
+                  - generic [ref=e121]:
+                    - button "❤️ 点赞 11" [ref=e122] [cursor=pointer]:
+                      - generic [ref=e123]: ❤️
+                      - generic [ref=e124]: 点赞
+                      - generic [ref=e125]: "11"
+                    - button "☆ 收藏 0" [ref=e126] [cursor=pointer]:
+                      - generic [ref=e127]: ☆
+                      - generic [ref=e128]: 收藏
+                      - generic [ref=e129]: "0"
+                    - link "✏️ 编辑" [ref=e130] [cursor=pointer]:
+                      - /url: /article/edit/1
+                      - generic [ref=e131]: ✏️
+                      - generic [ref=e132]: 编辑
+                    - button "🗑️ 删除" [ref=e133] [cursor=pointer]:
+                      - generic [ref=e134]: 🗑️
+                      - generic [ref=e135]: 删除
+                - generic [ref=e136]:
+                  - heading "评论 (0)" [level=2] [ref=e137]
+                  - generic [ref=e138]:
+                    - textbox "写下你的评论..." [active] [ref=e140]
+                    - button "发布评论" [ref=e142] [cursor=pointer]
+                  - generic [ref=e144]:
+                    - generic [ref=e145]:
+                      - generic [ref=e146]:
+                        - generic [ref=e147]: admin
+                        - generic [ref=e148]:
+                          - generic [ref=e149]: 2026年4月16日 16:15
+                          - button "回复" [ref=e150] [cursor=pointer]
+                      - generic [ref=e151]: 这是一条测试回复
+                    - generic [ref=e152]:
+                      - generic [ref=e153]:
+                        - generic [ref=e154]: admin
+                        - generic [ref=e155]:
+                          - generic [ref=e156]: 2026年4月16日 16:15
+                          - button "回复" [ref=e157] [cursor=pointer]
+                      - generic [ref=e158]: 这是一条测试评论
+                      - generic [ref=e160]:
+                        - generic [ref=e161]:
+                          - generic [ref=e162]: admin
+                          - generic [ref=e163]:
+                            - generic [ref=e164]: 2026年4月16日 16:15
+                            - button "回复" [ref=e165] [cursor=pointer]
+                        - generic [ref=e166]: 这是一条测试回复
+                    - generic [ref=e167]:
+                      - generic [ref=e168]:
+                        - generic [ref=e169]: admin
+                        - generic [ref=e170]:
+                          - generic [ref=e171]: 2026年4月16日 15:20
+                          - button "回复" [ref=e172] [cursor=pointer]
+                      - generic [ref=e173]: 这是一条测试评论，测试评论功能是否正常工作。
+                    - generic [ref=e174]:
+                      - generic [ref=e175]:
+                        - generic [ref=e176]: admin
+                        - generic [ref=e177]:
+                          - generic [ref=e178]: 2026年4月16日 15:18
+                          - button "回复" [ref=e179] [cursor=pointer]
+                      - generic [ref=e180]: 这是一条测试评论，测试评论功能是否正常工作。
+                    - generic [ref=e181]:
+                      - generic [ref=e182]:
+                        - generic [ref=e183]: admin
+                        - generic [ref=e184]:
+                          - generic [ref=e185]: 2026年4月16日 15:10
+                          - button "回复" [ref=e186] [cursor=pointer]
+                      - generic [ref=e187]: 这是一条测试评论，测试评论功能是否正常工作。
+                    - generic [ref=e188]:
+                      - generic [ref=e189]:
+                        - generic [ref=e190]: admin
+                        - generic [ref=e191]:
+                          - generic [ref=e192]: 2026年4月16日 15:06
+                          - button "回复" [ref=e193] [cursor=pointer]
+                      - generic [ref=e194]: 这是一条测试评论，测试评论功能是否正常工作。
+                    - generic [ref=e195]:
+                      - generic [ref=e196]:
+                        - generic [ref=e197]: admin
+                        - generic [ref=e198]:
+                          - generic [ref=e199]: 2026年4月16日 15:05
+                          - button "回复" [ref=e200] [cursor=pointer]
+                      - generic [ref=e201]: 这是一条测试评论，测试评论功能是否正常工作。
+                    - generic [ref=e202]:
+                      - generic [ref=e203]:
+                        - generic [ref=e204]: admin
+                        - generic [ref=e205]:
+                          - generic [ref=e206]: 2026年4月16日 14:35
+                          - button "回复" [ref=e207] [cursor=pointer]
+                      - generic [ref=e208]: 这是一条测试评论，测试评论功能是否正常工作。
+                    - generic [ref=e209]:
+                      - generic [ref=e210]:
+                        - generic [ref=e211]: admin
+                        - generic [ref=e212]:
+                          - generic [ref=e213]: 2026年4月16日 14:34
+                          - button "回复" [ref=e214] [cursor=pointer]
+                      - generic [ref=e215]: 这是一条测试评论，测试评论功能是否正常工作。
+              - generic [ref=e216]:
+                - generic [ref=e217]:
+                  - heading "关于作者" [level=3] [ref=e218]
+                  - generic [ref=e219]:
+                    - generic [ref=e220]: A
+                    - heading "admin" [level=4] [ref=e221]
+                    - paragraph [ref=e222]: 发布了多篇文章
+                    - button "关注作者" [ref=e223] [cursor=pointer]
+                - generic [ref=e224]:
+                  - heading "相关推荐" [level=3] [ref=e225]
+                  - generic [ref=e227]:
+                    - link "养猪生产中的“高危致死陷阱” 2026/3/20 👁️ ❤️" [ref=e228] [cursor=pointer]:
+                      - /url: /article/18
+                      - heading "养猪生产中的“高危致死陷阱”" [level=4] [ref=e229]
+                      - generic [ref=e230]:
+                        - generic [ref=e231]: 2026/3/20
+                        - generic [ref=e232]: 👁️
+                        - generic [ref=e233]: ❤️
+                    - link "母猪精细化饲养管理指南：从后备到哺乳的科学喂养 2026/3/20 👁️ ❤️" [ref=e234] [cursor=pointer]:
+                      - /url: /article/17
+                      - heading "母猪精细化饲养管理指南：从后备到哺乳的科学喂养" [level=4] [ref=e235]
+                      - generic [ref=e236]:
+                        - generic [ref=e237]: 2026/3/20
+                        - generic [ref=e238]: 👁️
+                        - generic [ref=e239]: ❤️
+                    - link "母猪的产后护理 2026/3/20 👁️ ❤️" [ref=e240] [cursor=pointer]:
+                      - /url: /article/16
+                      - heading "母猪的产后护理" [level=4] [ref=e241]
+                      - generic [ref=e242]:
+                        - generic [ref=e243]: 2026/3/20
+                        - generic [ref=e244]: 👁️
+                        - generic [ref=e245]: ❤️
+                    - link "在线教育的未来发展 2026/3/19 👁️ ❤️" [ref=e246] [cursor=pointer]:
+                      - /url: /article/15
+                      - heading "在线教育的未来发展" [level=4] [ref=e247]
+                      - generic [ref=e248]:
+                        - generic [ref=e249]: 2026/3/19
+                        - generic [ref=e250]: 👁️
+                        - generic [ref=e251]: ❤️
+                    - link "如何提高学习效率 2026/3/19 👁️ ❤️" [ref=e252] [cursor=pointer]:
+                      - /url: /article/14
+                      - heading "如何提高学习效率" [level=4] [ref=e253]
+                      - generic [ref=e254]:
+                        - generic [ref=e255]: 2026/3/19
+                        - generic [ref=e256]: 👁️
+                        - generic [ref=e257]: ❤️
+                    - link "日常运动的重要性 2026/3/19 👁️ ❤️" [ref=e258] [cursor=pointer]:
+                      - /url: /article/13
+                      - heading "日常运动的重要性" [level=4] [ref=e259]
+                      - generic [ref=e260]:
+                        - generic [ref=e261]: 2026/3/19
+                        - generic [ref=e262]: 👁️
+                        - generic [ref=e263]: ❤️
+                    - link "如何改善睡眠质量 2026/3/19 👁️ ❤️" [ref=e264] [cursor=pointer]:
+                      - /url: /article/12
+                      - heading "如何改善睡眠质量" [level=4] [ref=e265]
+                      - generic [ref=e266]:
+                        - generic [ref=e267]: 2026/3/19
+                        - generic [ref=e268]: 👁️
+                        - generic [ref=e269]: ❤️
+                    - link "如何建立良好的阅读习惯 2026/3/19 👁️ ❤️" [ref=e270] [cursor=pointer]:
+                      - /url: /article/11
+                      - heading "如何建立良好的阅读习惯" [level=4] [ref=e271]
+                      - generic [ref=e272]:
+                        - generic [ref=e273]: 2026/3/19
+                        - generic [ref=e274]: 👁️
+                        - generic [ref=e275]: ❤️
+                    - link "旅行中的健康饮食指南 2026/3/19 👁️ ❤️" [ref=e276] [cursor=pointer]:
+                      - /url: /article/10
+                      - heading "旅行中的健康饮食指南" [level=4] [ref=e277]
+                      - generic [ref=e278]:
+                        - generic [ref=e279]: 2026/3/19
+                        - generic [ref=e280]: 👁️
+                        - generic [ref=e281]: ❤️
+                    - link "数字营销的未来趋势 2026/3/19 👁️ ❤️" [ref=e282] [cursor=pointer]:
+                      - /url: /article/9
+                      - heading "数字营销的未来趋势" [level=4] [ref=e283]
+                      - generic [ref=e284]:
+                        - generic [ref=e285]: 2026/3/19
+                        - generic [ref=e286]: 👁️
+                        - generic [ref=e287]: ❤️
+        - generic [ref=e45]:
+          - generic [ref=e46]:
+            - generic [ref=e47]:
+              - heading "TechBlog" [level=3] [ref=e48]
+              - paragraph [ref=e49]: 一个充满科技感的个人博客平台，分享技术见解和生活感悟。
+            - generic [ref=e50]:
+              - heading "快速链接" [level=3] [ref=e51]
+              - list [ref=e52]:
+                - listitem [ref=e53]:
+                  - link "首页" [ref=e54] [cursor=pointer]:
+                    - /url: /
+                - listitem [ref=e55]:
+                  - link "分类" [ref=e56] [cursor=pointer]:
+                    - /url: /category
+                - listitem [ref=e57]:
+                  - link "搜索" [ref=e58] [cursor=pointer]:
+                    - /url: /search
+                - listitem [ref=e59]:
+                  - link "管理" [ref=e60] [cursor=pointer]:
+                    - /url: /admin
+            - generic [ref=e61]:
+              - heading "联系我" [level=3] [ref=e62]
+              - paragraph [ref=e63]: 邮箱：contact@techblog.com
+              - paragraph [ref=e64]: GitHub：github.com/techblog
+              - paragraph [ref=e65]: Twitter：@techblog
+          - paragraph [ref=e67]: © 2026 TechBlog. All rights reserved.
+    - contentinfo [ref=e68]:
+      - generic [ref=e69]:
+        - generic [ref=e70]:
+          - heading "TechBlog" [level=3] [ref=e71]
+          - paragraph [ref=e72]: 一个充满科技感的个人博客平台，分享技术见解和生活感悟。
+        - generic [ref=e73]:
+          - heading "快速链接" [level=3] [ref=e74]
+          - list [ref=e75]:
+            - listitem [ref=e76]:
+              - link "首页" [ref=e77] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e78]:
+              - link "分类" [ref=e79] [cursor=pointer]:
+                - /url: /category
+            - listitem [ref=e80]:
+              - link "搜索" [ref=e81] [cursor=pointer]:
+                - /url: /search
+            - listitem [ref=e82]:
+              - link "管理" [ref=e83] [cursor=pointer]:
+                - /url: /admin
+        - generic [ref=e84]:
+          - heading "联系我" [level=3] [ref=e85]
+          - paragraph [ref=e86]: 邮箱：contact@techblog.com
+          - paragraph [ref=e87]: GitHub：github.com/techblog
+          - paragraph [ref=e88]: Twitter：@techblog
+      - paragraph [ref=e90]: © 2026 TechBlog. All rights reserved.
+  - alert [ref=e91]: /article/1
